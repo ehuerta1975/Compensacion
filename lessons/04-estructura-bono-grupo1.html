@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><link rel="stylesheet" href="../styles/main.css"></head>
+<body>
+<div class="lesson">
+  <div class="eyebrow">Módulo 04 · Grupo 1</div>
+  <h1>Estructura para <em>Directores de proyecto</em></h1>
+  <div class="lesson-meta">
+    10 minutos <span class="separator">·</span> Lectura · Ejemplo numérico
+  </div>
+
+  <p class="lead">Los Directores participan en dos componentes complementarios: Bono Individual, vinculado a su desempeño y al de sus proyectos, y Bono ESCALA, vinculado al desempeño global de la empresa.</p>
+
+  <h2>Cálculo de la bolsa</h2>
+  <p>La bolsa a repartir se calcula aplicando a la utilidad del conjunto de proyectos del director el porcentaje del renglón en el que se ubique el resultado según la Tabla 1.</p>
+
+  <h2>Bono Individual — tres rubros, 33% cada uno</h2>
+
+  <div class="callout warning">
+    <strong>Regla de acceso</strong>
+    Para acceder al Bono Individual, los tres rubros deben cumplir como mínimo de manera <em>conjunta</em>. Si uno falla, ese rubro queda en cero y no aplica el bono individual.
+  </div>
+
+  <h3>1 · Utilidad de proyecto <span style="font-weight: 400; color: var(--fg-3); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: var(--tracking-wide); margin-left: var(--space-2);">Proporcional</span></h3>
+  <ul>
+    <li>Mínimo: 85%.</li>
+    <li>Tope: 100%.</li>
+    <li>Cálculo proporcional entre el mínimo y el tope.</li>
+  </ul>
+  <div class="formula">Ejemplo: 90% logrado × 33% = <strong>29.7%</strong> del rubro</div>
+
+  <h3>2 · Desviación de Margen <span style="font-weight: 400; color: var(--fg-3); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: var(--tracking-wide); margin-left: var(--space-2);">Binario · Cumple / No cumple</span></h3>
+  <p>La desviación de margen mide cuánto se aleja el margen real respecto al margen presupuestado del proyecto. El criterio es binario:</p>
+  <ul>
+    <li><strong>Cumple</strong> si la desviación es <em>mayor o igual a −2.0%</em> (es decir, el margen real no cae más de 2 puntos porcentuales por debajo del presupuestado) → 33% del rubro completo.</li>
+    <li><strong>No cumple</strong> si la desviación cae por debajo de −2.0% → 0%.</li>
+  </ul>
+  <div class="formula">
+Desviación ≥ −2.0%  →  <strong>Cumple</strong> (33%)
+Desviación &lt; −2.0%  →  <strong>No cumple</strong> (0%)
+  </div>
+
+  <h3>3 · Evaluación de Gerentes <span style="font-weight: 400; color: var(--fg-3); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: var(--tracking-wide); margin-left: var(--space-2);">Proporcional</span></h3>
+  <ul>
+    <li>Mínimo: 80%.</li>
+    <li>Tope: 100%.</li>
+    <li>Se calcula como el promedio de las evaluaciones mensuales en Integratec de todos los gerentes que reportaron al director.</li>
+  </ul>
+
+  <div class="callout warning">
+    <strong>Efecto cascada</strong>
+    <ul style="margin-top: var(--space-2); margin-bottom: 0;">
+      <li>El gerente acredita su evaluación anual si los <em>tres</em> KPIs alcanzan su mínimo de manera conjunta.</li>
+      <li>Si un KPI no alcanza el mínimo, ese KPI cuenta como <strong>cero</strong> y el gerente queda no aprobatorio.</li>
+      <li>Si un gerente del director queda no aprobatorio, todo el objetivo del director (Evaluación de Gerentes) se considera no aprobatorio.</li>
+      <li>Si un gerente omite su evaluación en Integratec en algún periodo, ese periodo cuenta como <strong>cero</strong> dentro del promedio anual.</li>
+    </ul>
+  </div>
+
+  <h2>Bono ESCALA</h2>
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="metric metric--orange">$30.8 M</div>
+      <div class="metric-label">Meta EBITDA 2026</div>
+    </div>
+    <div class="kpi-card">
+      <div class="metric">85 – 100%</div>
+      <div class="metric-label">Rango de logro proporcional</div>
+    </div>
+  </div>
+  <p>Para acceder al Bono ESCALA, el director debe haber cumplido el mínimo en cada rubro del Bono Individual. De lo contrario, la asignación queda sujeta a aprobación del Consejo.</p>
+
+  <div class="callout">
+    <strong>Antes del pago</strong>
+    Aunque la calificación dé acceso al bono, debes cumplir condiciones adicionales de vigencia en la empresa al momento del pago en marzo 2027. <em>Ver módulo 11.</em>
+  </div>
+</div>
+</body>
+</html>

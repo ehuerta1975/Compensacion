@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><link rel="stylesheet" href="../styles/main.css"></head>
+<body>
+<div class="lesson">
+  <div class="eyebrow">Módulo 09</div>
+  <h1>Casos prácticos</h1>
+  <div class="lesson-meta">
+    15 minutos <span class="separator">·</span> Práctica sin calificación
+  </div>
+
+  <p class="lead">Aplica lo aprendido en siete escenarios. Esta sección no afecta la calificación final; sirve para practicar antes del examen.</p>
+
+  <h2>Caso A — Director de proyecto</h2>
+  <div class="callout">
+    <strong>Datos</strong>
+    <ul style="margin-top: var(--space-2); margin-bottom: var(--space-3);">
+      <li>Utilidad de proyecto: 92%</li>
+      <li>Desviación de margen: −1.5% (cumple, está dentro del umbral de −2.0%)</li>
+      <li>Evaluación de gerentes: 88%</li>
+    </ul>
+    <strong style="text-transform: none; font-size: var(--fs-md); color: var(--fg-1); letter-spacing: 0; margin-bottom: 0;">¿Cuál es su porcentaje total del Bono Individual?</strong>
+  </div>
+
+  <details>
+    <summary>Ver solución</summary>
+    <div class="formula">
+Utilidad: 92% × 33% = <strong>30.36%</strong>
+Margen (binario, cumple): <strong>33%</strong>
+Eval. Gerentes: 88% × 33% = <strong>29.04%</strong>
+<hr>
+Total Bono Individual: <strong>92.4%</strong>
+    </div>
+  </details>
+
+  <h2>Caso B — Gerente</h2>
+  <div class="callout">
+    <strong>Datos</strong>
+    <ul style="margin-top: var(--space-2); margin-bottom: var(--space-3);">
+      <li>Satisfacción del cliente: 100%</li>
+      <li>Cobranza: 94%</li>
+      <li>Auditorías internas: 90%</li>
+    </ul>
+    <strong style="text-transform: none; font-size: var(--fs-md); color: var(--fg-1); letter-spacing: 0; margin-bottom: 0;">¿Accede al Bono Individual?</strong>
+  </div>
+
+  <details>
+    <summary>Ver solución</summary>
+    <div class="formula">
+<strong>No accede.</strong>
+Aunque Satisfacción y Auditorías cumplen, Cobranza (94%) no alcanza el mínimo del 95%.
+Como un rubro no cumple, no se accede al Bono Individual.
+    </div>
+  </details>
+
+  <h2>Caso C — Director de Staff</h2>
+  <div class="callout">
+    <strong>Situación</strong>
+    <p style="margin: var(--space-2) 0 var(--space-3); color: var(--fg-2);">El Director de Staff no completó su evaluación semestral en Integratec.</p>
+    <strong style="text-transform: none; font-size: var(--fs-md); color: var(--fg-1); letter-spacing: 0; margin-bottom: 0;">¿Qué pasa con su bono?</strong>
+  </div>
+
+  <details>
+    <summary>Ver solución</summary>
+    <div class="formula">
+Calificación = <strong>0</strong>. Sin bono.
+    </div>
+  </details>
+
+  <h2>Caso D — Director con margen al límite</h2>
+  <div class="callout">
+    <strong>Datos</strong>
+    <ul style="margin-top: var(--space-2); margin-bottom: var(--space-3);">
+      <li>Utilidad de proyecto: 95%</li>
+      <li>Desviación de margen: −2.3%</li>
+      <li>Evaluación de gerentes: 90%</li>
+    </ul>
+    <strong style="text-transform: none; font-size: var(--fs-md); color: var(--fg-1); letter-spacing: 0; margin-bottom: 0;">¿Cuál es su porcentaje total del Bono Individual?</strong>
+  </div>
+
+  <details>
+    <summary>Ver solución</summary>
+    <div class="formula">
+Utilidad: 95% × 33% = <strong>31.35%</strong>
+Margen: −2.3% &lt; −2.0%  →  <strong>No cumple</strong> → 0%
+Eval. Gerentes: 90% × 33% = <strong>29.7%</strong>
+<hr>
+<strong>No accede al Bono Individual.</strong>
+La desviación de margen está por debajo del umbral de −2.0%. Como un rubro no cumple, no se accede al Bono Individual aunque los otros dos sí cumplan.
+    </div>
+  </details>
+
+  <h2>Caso E — Gerente con un KPI en cero</h2>
+  <div class="callout">
+    <strong>Datos (promedios anuales por KPI)</strong>
+    <ul style="margin-top: var(--space-2); margin-bottom: var(--space-3);">
+      <li>Satisfacción del cliente: 92%</li>
+      <li>Cobranza: 93%</li>
+      <li>Auditorías internas: 88%</li>
+    </ul>
+    <strong style="text-transform: none; font-size: var(--fs-md); color: var(--fg-1); letter-spacing: 0; margin-bottom: 0;">Calcula su calificación final aplicando el método de evaluación anual del gerente.</strong>
+  </div>
+
+  <details>
+    <summary>Ver solución</summary>
+    <div class="formula">
+Satisfacción 92% ≥ 85%  →  entra como <strong>92%</strong>
+Cobranza     93% &lt; 95%  →  entra como <strong>0%</strong>
+Auditorías   88% ≥ 85%  →  entra como <strong>88%</strong>
+<hr>
+Calificación final = (92 + 0 + 88) / 3 = <strong>60%</strong>
+<strong>Gerente no aprobatorio.</strong> Se activa el efecto cascada sobre la Evaluación de Gerentes del director correspondiente.
+    </div>
+  </details>
+
+  <h2>Caso F — Director arrastrado por un gerente</h2>
+  <div class="callout">
+    <strong>Datos</strong>
+    <p style="margin: var(--space-2) 0 var(--space-3); color: var(--fg-2);">Un director tiene tres gerentes a cargo. Evaluaciones anuales:</p>
+    <ul style="margin-bottom: var(--space-3);">
+      <li>Gerente 1: 92%</li>
+      <li>Gerente 2: 85%</li>
+      <li>Gerente 3: 76% (no aprobatorio)</li>
+    </ul>
+    <p style="margin: 0 0 var(--space-3); color: var(--fg-2);">Resultados del director:</p>
+    <ul style="margin-bottom: var(--space-3);">
+      <li>Utilidad de proyecto: 96%</li>
+      <li>Desviación de margen: −1.0% (cumple)</li>
+    </ul>
+    <strong style="text-transform: none; font-size: var(--fs-md); color: var(--fg-1); letter-spacing: 0; margin-bottom: 0;">¿Cuál es el porcentaje total del Bono Individual del director?</strong>
+  </div>
+
+  <details>
+    <summary>Ver solución</summary>
+    <div class="formula">
+Utilidad: 96% × 33% = <strong>31.68%</strong>
+Margen: cumple → <strong>33%</strong>
+Eval. Gerentes: Gerente 3 quedó no aprobatorio (76% &lt; 80%)
+                → efecto cascada → todo el rubro = <strong>0%</strong>
+<hr>
+<strong>El director no accede al Bono Individual.</strong>
+Aunque dos gerentes aprobaron y los otros dos rubros del director cumplen ampliamente, un solo gerente no aprobatorio anula todo el rubro de Evaluación de Gerentes. Como un rubro queda en cero, no se accede al Bono Individual.
+    </div>
+  </details>
+
+  <h2>Caso G — Gerente sin evaluación en un periodo</h2>
+  <div class="callout">
+    <strong>Situación</strong>
+    <p style="margin: var(--space-2) 0 var(--space-3); color: var(--fg-2);">Un gerente tiene 11 evaluaciones mensuales registradas de Satisfacción del cliente con un promedio de 88%. En marzo, su evaluación no se registró en Integratec.</p>
+    <strong style="text-transform: none; font-size: var(--fs-md); color: var(--fg-1); letter-spacing: 0; margin-bottom: 0;">¿Cuál es su promedio anual de Satisfacción y cómo entra al cálculo final?</strong>
+  </div>
+
+  <details>
+    <summary>Ver solución</summary>
+    <div class="formula">
+Periodo sin evaluación  →  cuenta como <strong>0</strong>
+Promedio anual = (88% × 11 + 0% × 1) / 12 = <strong>80.7%</strong>
+
+¿80.7% ≥ 85%?  →  <strong>No</strong>  →  el KPI entra como <strong>0%</strong>
+<hr>
+<strong>El gerente queda no aprobatorio.</strong>
+Un solo periodo sin registrar fue suficiente para bajar el promedio anual del KPI por debajo del mínimo. La calificación final del gerente quedará afectada por este KPI en cero, y se activa el efecto cascada sobre el director.
+    </div>
+  </details>
+</div>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><link rel="stylesheet" href="../styles/main.css"></head>
+<body>
+<div class="lesson">
+  <div class="eyebrow">Módulo 07</div>
+  <h1>Distribución de la bolsa <em>Tabla 1</em></h1>
+  <div class="lesson-meta">
+    8 minutos <span class="separator">·</span> Tabla oficial
+  </div>
+
+  <p class="lead">La bolsa del bono para los Grupos 1 y 2 se distribuye con una fórmula incremental basada en el nivel de logro de la utilidad respecto a la meta.</p>
+
+  <h2>Lógica de distribución</h2>
+  <ol>
+    <li>Se identifica el renglón aplicable según el porcentaje de logro de utilidad respecto a la meta.</li>
+    <li>Se aplica el porcentaje de <strong>Bolsa %</strong> a la utilidad real del proyecto. El resultado es la bolsa total a repartir.</li>
+    <li>Esa bolsa se divide entre los dos componentes (Bono Individual y Bono ESCALA) según los porcentajes de las columnas <em>Individual</em> y <em>Escala</em>.</li>
+    <li>Al rebasar el 100% de la meta, se activa un componente <strong>Incremental</strong> que premia el sobre-cumplimiento.</li>
+  </ol>
+
+  <h2>Tabla 1 — Distribución oficial</h2>
+
+  <div class="tabla-1-wrapper">
+  <table class="tabla-1">
+    <thead>
+      <tr>
+        <th>Meta</th>
+        <th>Individual</th>
+        <th>Escala</th>
+        <th>Incremental</th>
+        <th>Bolsa %</th>
+        <th>Utilidad Proyecto</th>
+        <th>Bolsa</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>85%</td>
+        <td>6%</td>
+        <td>6%</td>
+        <td>0%</td>
+        <td>11%</td>
+        <td>$&nbsp;&nbsp;&nbsp;85.0</td>
+        <td>$&nbsp;&nbsp;&nbsp;9.4</td>
+      </tr>
+      <tr>
+        <td>90%</td>
+        <td>6%</td>
+        <td>6%</td>
+        <td>0%</td>
+        <td>11%</td>
+        <td>$&nbsp;&nbsp;&nbsp;90.0</td>
+        <td>$&nbsp;&nbsp;&nbsp;9.9</td>
+      </tr>
+      <tr>
+        <td>95%</td>
+        <td>6%</td>
+        <td>6%</td>
+        <td>0%</td>
+        <td>11%</td>
+        <td>$&nbsp;&nbsp;&nbsp;95.0</td>
+        <td>$&nbsp;&nbsp;10.5</td>
+      </tr>
+      <tr class="tabla-1__meta">
+        <td><strong>100%</strong></td>
+        <td><strong>6%</strong></td>
+        <td><strong>6%</strong></td>
+        <td><strong>0%</strong></td>
+        <td><strong>11%</strong></td>
+        <td><strong>$&nbsp;100.0</strong></td>
+        <td><strong>$&nbsp;11.0</strong></td>
+      </tr>
+      <tr>
+        <td>+5%</td>
+        <td>7%</td>
+        <td>7%</td>
+        <td>2%</td>
+        <td>13%</td>
+        <td>$&nbsp;105.0</td>
+        <td>$&nbsp;13.7</td>
+      </tr>
+      <tr>
+        <td>+10%</td>
+        <td>8%</td>
+        <td>8%</td>
+        <td>4%</td>
+        <td>15%</td>
+        <td>$&nbsp;110.0</td>
+        <td>$&nbsp;16.5</td>
+      </tr>
+      <tr>
+        <td>+15%</td>
+        <td>9%</td>
+        <td>9%</td>
+        <td>6%</td>
+        <td>17%</td>
+        <td>$&nbsp;115.0</td>
+        <td>$&nbsp;19.6</td>
+      </tr>
+      <tr>
+        <td>+20%</td>
+        <td>10%</td>
+        <td>10%</td>
+        <td>8%</td>
+        <td>19%</td>
+        <td>$&nbsp;120.0</td>
+        <td>$&nbsp;22.8</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p class="caption">Cifras de Utilidad Proyecto y Bolsa expresadas en millones de pesos (mdp). Ejemplo construido sobre una meta base de $100 M.</p>
+
+  <h2>Cómo leer la tabla</h2>
+  <p>La fila base es <strong>100% de la meta</strong>, marcada en negritas. Hasta ese renglón, la Bolsa % es siempre 11% (6% Individual + 6% Escala, sin Incremental). De ahí en adelante, cada incremento de 5 puntos sobre la meta agrega 2 puntos de Incremental y eleva los componentes Individual y Escala en un punto.</p>
+
+  <div class="callout brand">
+    <strong>Idea clave</strong>
+    Llegar al 100% de la meta es el punto de partida del bono. Cada punto adicional de sobre-cumplimiento se traduce en una bolsa mayor a repartir entre los componentes.
+  </div>
+
+  <h2>Ejemplo de aplicación</h2>
+  <div class="formula">
+Logro de utilidad: <strong>+10%</strong> sobre meta
+Utilidad real del proyecto: <strong>$110 M</strong>
+Bolsa % aplicable (renglón +10%): <strong>15%</strong>
+<hr>
+Bolsa total = $110 M × 15% = <strong>$16.5 M</strong>
+
+Distribución:
+  Bono Individual: $110 M × 8%  = <strong>$8.8 M</strong>
+  Bono ESCALA:     $110 M × 8%  = <strong>$8.8 M</strong>
+  (Diferencia con la Bolsa total corresponde al efecto incremental)
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compensación Variable 2026 — ESCALA</title>
+  <link rel="icon" href="assets/logo/symbol-orange.png" type="image/png">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="course-header">
+    <div class="header-brand">
+      <img src="assets/logo/wordmark-black.png" alt="ESCALA">
+      <div class="divider"></div>
+      <div class="header-content">
+        <h1>Compensación Variable 2026</h1>
+        <span class="subtitle">Curso obligatorio</span>
+      </div>
+    </div>
+    <div class="progress-container">
+      <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+      <span id="progress-text">0%</span>
+    </div>
+  </header>
+
+  <div class="main-layout">
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-label">Contenido</div>
+      <ol id="lesson-list">
+        <li data-lesson="00-bienvenida.html">Bienvenida</li>
+        <li data-lesson="01-objetivo-y-alcance.html">01 — Objetivo y alcance</li>
+        <li data-lesson="02-definiciones-clave.html">02 — Definiciones</li>
+        <li data-lesson="03-responsabilidades.html">03 — Responsabilidades</li>
+        <li data-lesson="04-estructura-bono-grupo1.html">04 — Grupo 1 · Directores</li>
+        <li data-lesson="05-estructura-bono-grupo2.html">05 — Grupo 2 · Gerentes</li>
+        <li data-lesson="06-estructura-bono-grupo3.html">06 — Grupo 3 · Directores Staff</li>
+        <li data-lesson="07-distribucion-bolsa.html">07 — Distribución de bolsa</li>
+        <li data-lesson="08-bono-escala-ebitda.html">08 — Bono ESCALA · EBITDA</li>
+        <li data-lesson="09-casos-practicos.html">09 — Casos prácticos</li>
+        <li data-lesson="10-principios-rectores.html">10 — Principios rectores</li>
+        <li data-lesson="11-condiciones-acceso.html">11 — Condiciones de acceso</li>
+        <li data-lesson="99-examen-final.html" class="exam">Examen final</li>
+      </ol>
+    </nav>
+
+    <main class="content" id="content">
+      <iframe id="lesson-frame" src="lessons/00-bienvenida.html" frameborder="0"></iframe>
+    </main>
+  </div>
+
+  <footer class="course-footer">
+    <button id="btn-prev" class="btn-nav">Anterior</button>
+    <span id="lesson-indicator">Lección 00 / 12</span>
+    <button id="btn-next" class="btn-nav primary">Siguiente</button>
+  </footer>
+
+  <script src="js/progress.js"></script>
+  <script src="js/navigation.js"></script>
+</body>
+</html>

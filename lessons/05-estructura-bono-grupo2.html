@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><link rel="stylesheet" href="../styles/main.css"></head>
+<body>
+<div class="lesson">
+  <div class="eyebrow">Módulo 05 · Grupo 2</div>
+  <h1>Estructura para <em>Gerentes</em></h1>
+  <div class="lesson-meta">
+    8 minutos <span class="separator">·</span> Lectura · Ejemplo numérico
+  </div>
+
+  <p class="lead">El bono de Gerentes se basa en tres KPIs con ponderación equivalente, cada uno con su propio umbral mínimo.</p>
+
+  <h2>Bolsas máximas</h2>
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="metric">2 meses</div>
+      <div class="metric-label">Bolsa Individual (tope)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="metric">1 mes</div>
+      <div class="metric-label">Bolsa ESCALA (tope)</div>
+    </div>
+  </div>
+
+  <h2>Bono Individual — tres KPIs, 33% cada uno</h2>
+
+  <div class="callout warning">
+    <strong>Regla de acceso</strong>
+    Los tres KPIs deben cumplir su mínimo <em>conjuntamente</em>. Si uno falla, ese rubro queda en cero y no aplica el bono individual.
+  </div>
+
+  <h3>1 · Satisfacción del cliente <span style="font-weight: 400; color: var(--fg-3); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: var(--tracking-wide); margin-left: var(--space-2);">Proporcional</span></h3>
+  <ul>
+    <li>Mínimo: 85%.</li>
+    <li>Tope: 100%.</li>
+  </ul>
+  <div class="formula">Ejemplo: 90% × 33% = <strong>30%</strong> del rubro</div>
+
+  <h3>2 · Cobranza <span style="font-weight: 400; color: var(--fg-3); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: var(--tracking-wide); margin-left: var(--space-2);">Proporcional</span></h3>
+  <ul>
+    <li>Mínimo: <em>95%</em>. El umbral más exigente de los tres.</li>
+    <li>Tope: 100%.</li>
+  </ul>
+
+  <h3>3 · Auditorías internas <span style="font-weight: 400; color: var(--fg-3); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: var(--tracking-wide); margin-left: var(--space-2);">Proporcional</span></h3>
+  <ul>
+    <li>Mínimo: 85%.</li>
+    <li>Tope: 100%.</li>
+  </ul>
+
+  <div class="callout">
+    <strong>Cálculo final del Bono Individual</strong>
+    Hasta 2 meses de sueldo base, multiplicado por la calificación de objetivos.
+  </div>
+
+  <h2>Cómo se calcula la evaluación anual</h2>
+  <p>La evaluación del gerente se construye en cuatro pasos. Cada KPI se mide mes a mes durante el año, y al cierre se valida contra su mínimo antes de promediar los tres.</p>
+
+  <div class="formula"><pre style="margin:0;background:transparent;border:none;padding:0;font-family:inherit;font-size:inherit;line-height:1.5;white-space:pre">Mes 01 ─┐
+Mes 02 ─┤
+...     ├── Promedio anual del KPI ── ¿≥ mínimo? ── Sí → entra al promedio
+Mes 12 ─┘                                       └── No → entra como 0%</pre></div>
+
+  <p>Se repite para los tres KPIs. La calificación final del gerente es el <em>promedio simple</em> de los tres resultados (33% cada uno).</p>
+
+  <h3>Ejemplo</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>KPI</th>
+        <th>Promedio anual</th>
+        <th>Mínimo</th>
+        <th>Entra al cálculo como</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Satisfacción del cliente</td>
+        <td>92%</td>
+        <td>85%</td>
+        <td>92%</td>
+      </tr>
+      <tr>
+        <td>Cobranza</td>
+        <td>93%</td>
+        <td>95%</td>
+        <td><strong>0%</strong> (no alcanzó el mínimo)</td>
+      </tr>
+      <tr>
+        <td>Auditorías internas</td>
+        <td>88%</td>
+        <td>85%</td>
+        <td>88%</td>
+      </tr>
+      <tr>
+        <td colspan="3"><strong>Calificación final</strong></td>
+        <td><strong>(92 + 0 + 88) / 3 = 60%</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout warning">
+    <strong>Consecuencia</strong>
+    Como un KPI quedó en cero, el gerente se considera no aprobatorio. Esto activa el <em>efecto cascada</em> sobre la Evaluación de Gerentes del director correspondiente.
+  </div>
+
+  <h2>Bono ESCALA</h2>
+  <ul>
+    <li>Meta institucional 2026: $30.8 M EBITDA.</li>
+    <li>Cálculo proporcional del 85% al 100% de logro.</li>
+    <li>Hasta 1 mes de sueldo base × calificación de objetivos.</li>
+  </ul>
+
+  <div class="callout">
+    <strong>Antes del pago</strong>
+    Aunque tu calificación dé acceso al bono, debes acreditar al menos 6 meses en la empresa con KPIs medidos en Integratec, y estar vigente en marzo 2027. <em>Ver módulo 11.</em>
+  </div>
+</div>
+</body>
+</html>

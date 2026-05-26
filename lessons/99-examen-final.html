@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><link rel="stylesheet" href="../styles/main.css"></head>
+<body>
+<div class="lesson">
+  <div class="eyebrow">Evaluación</div>
+  <h1>Examen <em>final</em></h1>
+  <div class="lesson-meta">
+    20 preguntas <span class="separator">·</span> 15 minutos <span class="separator">·</span> Mínimo 80%
+  </div>
+
+  <div class="exam-intro">
+    <strong style="display: block; text-transform: uppercase; font-size: var(--fs-2xs); letter-spacing: var(--tracking-wide); color: var(--fg-3); font-weight: 500; margin-bottom: var(--space-3);">Instrucciones</strong>
+    <ul style="margin-bottom: 0;">
+      <li>Lee cada pregunta con atención.</li>
+      <li>Selecciona una sola respuesta por pregunta.</li>
+      <li>Al terminar, presiona <strong>Enviar respuestas</strong> para ver tu calificación.</li>
+      <li>Calificación mínima aprobatoria: 80% (16 de 20 correctas).</li>
+    </ul>
+  </div>
+
+  <div id="exam-container"></div>
+
+  <script src="../js/exam.js"></script>
+  <script>
+    renderExam('exam-container');
+  </script>
+</div>
+</body>
+</html>
